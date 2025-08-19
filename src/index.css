@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+  scroll-behavior: smooth; /* 🟢 Smooth scrolling */
+}
+
+html::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
