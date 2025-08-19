@@ -139,16 +139,16 @@ const Contact = () => {
           </p>
         </div>
           
-        <div className='grid md:grid-cols-2 gap-12 max-w-4xl mx-auto'>
+        <div className='grid md:grid-cols-2 gap-12 md:max-w-4xl  md:mx-auto'>
           {/* 📝 Form */}
-          <form action="https://formspree.io/f/mnnzydew" method="POST" className='form-section space-y-6'>
+          <form action="https://formspree.io/f/mnnzydew" method="POST" className='form-section space-y-6 flex flex-col items-center justify-center '>
             <input
               type="text"
               placeholder="Your Name"
               name='name'
               value={data.name}
               onChange={(e) => handleChange("name", e.target.value)}
-              className='contact-input w-full p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 hover:border-gray-600'
+              className='contact-input w-full   p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 hover:border-gray-600'
             />
             <input
               type="email"
@@ -156,7 +156,7 @@ const Contact = () => {
               name='email'
               value={data.email}
               onChange={(e) => handleChange("email", e.target.value)}
-              className='contact-input w-full p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 hover:border-gray-600'
+              className='contact-input w-full   p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 hover:border-gray-600'
             />
             <textarea
               placeholder="Your Message"
@@ -164,11 +164,11 @@ const Contact = () => {
               name='message'
               value={data.message}
               onChange={(e) => handleChange("message", e.target.value)}
-              className='contact-input w-full p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 resize-none hover:border-gray-600'
+              className='contact-input w-full   p-4 bg-gray-800 border border-gray-700 rounded-lg focus:border-blue-400 focus:outline-none transition-all duration-300 text-white placeholder-gray-400 resize-none hover:border-gray-600'
             />
             <button
               type='submit'
-              className='send-btn w-full bg-subtle-blue hover:bg-pure-white hover:text-pure-black font-system py-4 rounded-lg font-semibold transition-all duration-300 text-white shadow-lg'
+              className='send-btn w-full   bg-subtle-blue hover:bg-pure-white hover:text-pure-black font-system py-4 rounded-lg font-semibold transition-all duration-300 text-white shadow-lg'
             >
               Send Message
             </button>

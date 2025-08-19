@@ -5,9 +5,11 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" style="border-radius: 100%; " href="/me.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preload" href="/comic_drone.glb" as="fetch" type="model/gltf+json">
-  <link rel="preload" href="/mercenary_astronaut.glb" as="fetch" type="model/gltf+json">
   <link rel="preload" href="/assets/main-image.webp" as="image">
+  
+  <!-- Preload models only on larger screens where they might be used -->
+  <link rel="preload" href="/comic_drone.glb" as="fetch" type="model/gltf+json" media="(min-width: 1024px)">
+  <link rel="preload" href="/mercenary_astronaut.glb" as="fetch" type="model/gltf+json" media="(min-width: 1024px)">
 
   <title>Azelmad.dev</title>
 </head>
